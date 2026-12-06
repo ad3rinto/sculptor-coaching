@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-KM9L2THQEN"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-KM9L2THQEN');
+</script>
+<!-- Mailchimp -->
+<script id="mcjs">!function(c,h,i,m,p){m=c.createElement(h),p=c.getElementsByTagName(h)[0],m.async=1,m.src=i,p.parentNode.insertBefore(m,p)}(document,"script","https://chimpstatic.com/mcjs-connected/js/users/55c08151afa607fe367337af3/266ecb78418b2b4eb1a76c62a.js");</script>
+<meta name="author" content="Created by bammdigital">
+<link href="../assets/apple-icon-180x180.png" rel="apple-touch-icon">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sculptor Coaching | Business Analysis, Project and Product Management Coaching</title>
+<meta name="description" content="Personal coaching for business analysis, project management and product roles in the UK. Weekly group sessions and one-to-ones, 3-month programmes from £75 a week.">
+<meta property="og:title" content="Sculptor Coaching">
+<meta property="og:description" content="Transform your career in tech. Personal coaching for BA, PM and product roles in the UK.">
+<meta property="og:type" content="website">
+<link rel="icon" type="image/svg+xml" href="../assets/brand/sculptor-coaching-icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@500;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/*
+  Sculptor Coaching homepage — Route map design. White ground, near-black ink, three line colours borrowed
+  from transit maps: one per programme. Inversion of the usual pairing:
+  a heavy grotesk for headlines, a reading serif for body.
+  The one bold thing: the programmes drawn as three lines leaving one interchange.
+*/
+:root{
+  --bg:#ffffff;--soft:#f3f4f1;--line:#dcdfd9;--ink:#141c18;--mute:#4f5a54;
+  --ba:#1e4d3a;--ojt:#b86e12;--pm:#2f5597;
+  --head:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;--body:"Source Serif 4",Georgia,serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.7 var(--body);-webkit-font-smoothing:antialiased}
+a{color:var(--ink)}
+:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(20px,5vw,64px)}
+h1,h2,h3{font-family:var(--head);margin:0;text-wrap:balance}
+h2{font-weight:800;font-size:clamp(34px,4.2vw,56px);line-height:1.02;letter-spacing:-.035em}
+p{margin:0}
+.lead{font-size:clamp(19px,1.6vw,21px);color:var(--mute);max-width:32em}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding:0 30px;border-radius:6px;background:var(--ink);color:#fff;font:700 16px var(--head);text-decoration:none}
+.btn:hover{background:var(--ba);color:#fff}
+.ghost{font:700 16px var(--head);text-decoration:underline;text-underline-offset:5px}
+
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:80px;gap:24px;border-bottom:1px solid var(--line)}
+.top nav{display:flex;gap:30px;align-items:center;font:600 15px var(--head)}
+.top nav a{text-decoration:none}
+.top nav .btn{min-height:44px;padding:0 20px;font-size:15px}
+
+.hero{padding:clamp(48px,7vw,96px) 0 clamp(56px,7vw,96px)}
+.hero h1{font-weight:800;font-size:clamp(54px,8.6vw,128px);line-height:.92;letter-spacing:-.05em;max-width:11ch}
+.hero .row{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px 64px;align-items:end}
+.hero .act{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;margin-top:32px}
+.map{margin-top:clamp(40px,5vw,72px);background:var(--soft);border-radius:20px;padding:clamp(20px,3vw,40px)}
+.map svg{width:100%;height:auto;display:block}
+.map text{font-family:var(--head)}
+.map-list{display:none}
+.map-cap{font:600 16px/1.5 var(--head);color:var(--mute);margin:0 0 8px;max-width:44em}
+@media (prefers-reduced-motion:no-preference){
+  .route{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 1.8s cubic-bezier(.5,0,.2,1) forwards}
+  .route.r2{animation-delay:.15s}.route.r3{animation-delay:.3s}
+  @keyframes draw{to{stroke-dashoffset:0}}
+}
+
+.sec{padding:clamp(72px,9vw,128px) 0}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 72px;align-items:end;margin-bottom:52px}
+
+.lines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.ln{border:1px solid var(--line);border-radius:14px;padding:30px;display:flex;flex-direction:column;gap:14px}
+.ln .tag{display:inline-flex;align-items:center;gap:10px;font:700 14px var(--head);color:var(--mute)}
+.ln .tag i{width:28px;height:8px;border-radius:4px}
+.ln h3{font-weight:800;font-size:28px;line-height:1.08;letter-spacing:-.025em}
+.ln .price{margin-top:auto;padding-top:18px;border-top:1px solid var(--line);font:800 40px/1 var(--head);letter-spacing:-.03em}
+.ln .price small{font:500 15px var(--head);color:var(--mute);letter-spacing:0;margin-left:6px}
+.note{margin-top:28px;font:500 15px var(--head);color:var(--mute);display:flex;flex-wrap:wrap;gap:8px 32px}
+
+.dark{background:var(--ink);color:#fff}
+.dark .lead{color:#b9c2bc}
+.dark :focus-visible{outline-color:#fff}
+.stops{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;position:relative}
+.stops::before{content:"";position:absolute;left:0;right:0;top:15px;height:4px;background:#fff;border-radius:2px}
+.stops li{position:relative;padding-top:52px;padding-right:32px}
+.stops li::before{content:"";position:absolute;top:0;left:0;width:34px;height:34px;border-radius:50%;background:var(--ink);border:4px solid #fff}
+.stops h3{font-weight:700;font-size:20px}
+.stops p{color:#b9c2bc;margin-top:6px}
+.weekly{margin-top:64px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px}
+.weekly div{background:#1f2a24;border-radius:14px;padding:32px}
+.weekly b{display:block;font:800 clamp(44px,5vw,64px)/1 var(--head);letter-spacing:-.04em}
+.weekly h3{font-weight:700;font-size:19px;margin-top:16px}
+.weekly p{color:#b9c2bc;margin-top:6px}
+
+.people{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:40px 88px;align-items:center}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.ph{aspect-ratio:1;border-radius:14px;background:var(--soft);border:1px dashed #b7bdb6;display:flex;flex-direction:column;justify-content:flex-end;padding:20px;font:500 14px var(--head);color:var(--mute)}
+.ph b{font-size:22px;color:var(--ink);letter-spacing:-.02em}
+
+.faq{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px 96px}
+details{border-top:2px solid var(--ink);padding:22px 0}
+details+details{border-top-width:1px;border-top-color:var(--line)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:24px;font:700 19px var(--head)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:26px;line-height:.9}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--mute);max-width:36em}
+
+.cta{background:var(--ba);color:#fff}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px 64px;align-items:end}
+.cta h2{font-size:clamp(44px,6.4vw,92px);line-height:.95;letter-spacing:-.045em}
+.cta p{color:#dbe7e0}
+.cta a{color:#fff}
+.cta .btn{background:#fff;color:var(--ink);margin-top:28px}
+.cta .btn:hover{background:#e7efe9}
+.cta :focus-visible{outline-color:#fff}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;padding-block:28px;font:500 14px var(--head);color:var(--mute)}
+
+@media (max-width:900px){
+  .hero .row,.split,.people,.faq,.cta .wrap,.weekly{grid-template-columns:minmax(0,1fr)}
+  .lines{grid-template-columns:minmax(0,1fr)}
+  .stops{grid-template-columns:minmax(0,1fr);gap:28px}
+  .stops::before{left:15px;right:auto;top:0;bottom:0;width:4px;height:auto}
+  .stops li{padding:0 0 0 56px}
+  .top nav a:not(.btn){display:none}
+}
+@media (max-width:700px){
+  .map svg{display:none}
+  .map-list{display:flex;flex-direction:column;gap:18px;margin:0;padding:0;list-style:none;font:600 16px/1.4 var(--head)}
+  .map-list li{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;align-items:center}
+  .map-list i{width:44px;height:10px;border-radius:5px;grid-row:span 2}
+  .map-list span{font-weight:500;font-size:14px;color:var(--mute)}
+}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <img src="../assets/brand/sculptor-coaching-logo.svg" alt="Sculptor Coaching" style="height:38px;width:auto">
+  <nav aria-label="Main"><a href="#programmes">Programmes</a><a href="#how">How it works</a><a href="#faq">Questions</a><a class="btn cta-call" href="#contact">Book a free call</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+  <div class="row">
+    <h1>Find your route into tech.</h1>
+    <div>
+      <p class="lead">Three coaching programmes into business analysis, project management and product roles in the UK. Every route starts with a free call.</p>
+      <div class="act"><a class="btn cta-call" href="#contact">Book a free call</a><a class="ghost" href="#programmes">Compare the routes</a></div>
+    </div>
+  </div>
+  <div class="map">
+    <p class="map-cap">Career Switchers: what you will have made by each point. Every piece goes into the portfolio you show employers.</p>
+    <svg viewBox="40 70 1160 340" role="img" aria-label="Career Switchers route map. After a free call there are two tracks. Business analysis: transferable skills audit in week 1, requirements log in week 3, live requirements workshop in week 6, user stories and use cases in week 9, portfolio showcase in week 12. Project management: transferable skills audit in week 1, project charter in week 3, RAID log in week 6, change request in week 9, portfolio showcase in week 12. Mock interviews in weeks 1, 6, 9 and 12 on both tracks.">
+      <path class="route r1" d="M110 240 C 190 240, 190 150, 270 150 H 1160" fill="none" stroke="#1e4d3a" stroke-width="14" stroke-linecap="round"/>
+      <path class="route r3" d="M110 240 C 190 240, 190 330, 270 330 H 1160" fill="none" stroke="#2f5597" stroke-width="14" stroke-linecap="round"/>
+      <path d="M330 240 H 1122" stroke="#141c18" stroke-width="3" stroke-dasharray="2 8" stroke-linecap="round" fill="none"/>
+      <rect x="323" y="233" width="14" height="14" rx="2" fill="#141c18"/><rect x="683" y="233" width="14" height="14" rx="2" fill="#141c18"/><rect x="899" y="233" width="14" height="14" rx="2" fill="#141c18"/><rect x="1115" y="233" width="14" height="14" rx="2" fill="#141c18"/>
+      <text x="870" y="270" text-anchor="middle" font-size="14" font-weight="700" fill="#141c18">Mock interviews in weeks 1, 6, 9 and 12</text>
+      <circle cx="330" cy="150" r="17" fill="#fff" stroke="#1e4d3a" stroke-width="5"/><text x="330" y="155" text-anchor="middle" font-size="14" font-weight="800" fill="#141c18">1</text>
+<text x="330" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#141c18">Transferable</text><text x="330" y="116" text-anchor="middle" font-size="15" font-weight="500" fill="#4f5a54">skills audit</text>
+<circle cx="474" cy="150" r="17" fill="#fff" stroke="#1e4d3a" stroke-width="5"/><text x="474" y="155" text-anchor="middle" font-size="14" font-weight="800" fill="#141c18">3</text>
+<text x="474" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#141c18">Requirements</text><text x="474" y="116" text-anchor="middle" font-size="15" font-weight="500" fill="#4f5a54">log</text>
+<circle cx="690" cy="150" r="17" fill="#fff" stroke="#1e4d3a" stroke-width="5"/><text x="690" y="155" text-anchor="middle" font-size="14" font-weight="800" fill="#141c18">6</text>
+<text x="690" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#141c18">Live requirements</text><text x="690" y="116" text-anchor="middle" font-size="15" font-weight="500" fill="#4f5a54">workshop</text>
+<circle cx="906" cy="150" r="17" fill="#fff" stroke="#1e4d3a" stroke-width="5"/><text x="906" y="155" text-anchor="middle" font-size="14" font-weight="800" fill="#141c18">9</text>
+<text x="906" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#141c18">User stories</text><text x="906" y="116" text-anchor="middle" font-size="15" font-weight="500" fill="#4f5a54">and use cases</text>
+<circle cx="1122" cy="150" r="17" fill="#fff" stroke="#1e4d3a" stroke-width="5"/><text x="1122" y="155" text-anchor="middle" font-size="14" font-weight="800" fill="#141c18">12</text>
+<text x="1122" y="96" text-anchor="middle" font-size="15" font-weight="700" fill="#141c18">Portfolio</text><text x="1122" y="116" text-anchor="middle" font-size="15" font-weight="500" fill="#4f5a54">showcase</text>
+      <circle cx="330" cy="330" r="17" fill="#fff" stroke="#2f5597" stroke-width="5"/><text x="330" y="335" text-anchor="middle" font-size="14" font-weight="800" fill="#141c18">1</text>
+<text x="330" y="374" text-anchor="middle" font-size="15" font-weight="700" fill="#141c18">Transferable</text><text x="330" y="394" text-anchor="middle" font-size="15" font-weight="500" fill="#4f5a54">skills audit</text>
+<circle cx="474" cy="330" r="17" fill="#fff" stroke="#2f5597" stroke-width="5"/><text x="474" y="335" text-anchor="middle" font-size="14" font-weight="800" fill="#141c18">3</text>
+<text x="474" y="374" text-anchor="middle" font-size="15" font-weight="700" fill="#141c18">Project</text><text x="474" y="394" text-anchor="middle" font-size="15" font-weight="500" fill="#4f5a54">charter</text>
+<circle cx="690" cy="330" r="17" fill="#fff" stroke="#2f5597" stroke-width="5"/><text x="690" y="335" text-anchor="middle" font-size="14" font-weight="800" fill="#141c18">6</text>
+<text x="690" y="374" text-anchor="middle" font-size="15" font-weight="700" fill="#141c18">RAID</text><text x="690" y="394" text-anchor="middle" font-size="15" font-weight="500" fill="#4f5a54">log</text>
+<circle cx="906" cy="330" r="17" fill="#fff" stroke="#2f5597" stroke-width="5"/><text x="906" y="335" text-anchor="middle" font-size="14" font-weight="800" fill="#141c18">9</text>
+<text x="906" y="374" text-anchor="middle" font-size="15" font-weight="700" fill="#141c18">Change</text><text x="906" y="394" text-anchor="middle" font-size="15" font-weight="500" fill="#4f5a54">request</text>
+<circle cx="1122" cy="330" r="17" fill="#fff" stroke="#2f5597" stroke-width="5"/><text x="1122" y="335" text-anchor="middle" font-size="14" font-weight="800" fill="#141c18">12</text>
+<text x="1122" y="374" text-anchor="middle" font-size="15" font-weight="700" fill="#141c18">Portfolio</text><text x="1122" y="394" text-anchor="middle" font-size="15" font-weight="500" fill="#4f5a54">showcase</text>
+      <g font-size="16" font-weight="800" text-anchor="middle"><text x="582" y="190" fill="#1e4d3a">Business analysis</text><text x="582" y="304" fill="#2f5597">Project management</text></g>
+      <circle cx="100" cy="240" r="30" fill="#fff" stroke="#141c18" stroke-width="7"/>
+      <text x="100" y="298" text-anchor="middle" font-size="18" font-weight="800" fill="#141c18">Free call</text>
+    </svg>
+    <ul class="map-list">
+      <li><i style="background:#141c18;width:22px;height:22px;border-radius:50%"></i>Free call<span>Every route starts here</span></li>
+      <li><i style="background:#1e4d3a"></i>Business analysis<span>Wk 1 skills audit · Wk 3 requirements log · Wk 6 live workshop · Wk 9 user stories · Wk 12 portfolio showcase</span></li>
+      <li><i style="background:#2f5597"></i>Project management<span>Wk 1 skills audit · Wk 3 project charter · Wk 6 RAID log · Wk 9 change request · Wk 12 portfolio showcase</span></li>
+      <li><i style="background:#141c18;height:4px"></i>Mock interviews<span>Weeks 1, 6, 9 and 12, so you can see your progress</span></li>
+    </ul>
+  </div>
+</div></section>
+
+<section id="programmes" class="sec" style="padding-top:0"><div class="wrap">
+  <div class="split"><h2>Same rhythm. Different destination.</h2><p class="lead">Each programme runs for 3 months, with a group session and a one-to-one every week. Pick the line that starts where you are.</p></div>
+  <div class="lines">
+    <article class="ln"><span class="tag"><i style="background:var(--ba)"></i>Changing career</span><h3>Career Switchers</h3><p>For people moving into BA, PM or PMO work. Practical exercises, your CV, the job search and interviews.</p><p class="price">£75<small>a week</small></p></article>
+    <article class="ln"><span class="tag"><i style="background:var(--ojt)"></i>Already in the role</span><h3>On The Job Support</h3><p>For working BAs and PMs. Core and soft skills, advanced principles and progression.</p><p class="price">£85<small>a week</small></p></article>
+    <article class="ln"><span class="tag"><i style="background:var(--pm)"></i>Moving into product</span><h3>Product Management Transition</h3><p>Product coaching and exercises, then CV and interview preparation for product roles.</p><p class="price">£85<small>a week</small></p></article>
+  </div>
+  <p class="note"><span>3 months each</span><span>Paid every 4 weeks by bank transfer</span><span>All online on Google Meet</span></p>
+</div></section>
+
+<section id="how" class="sec dark"><span id="path"></span><div class="wrap">
+  <div class="split"><h2 style="color:#fff">How you get on board</h2><p class="lead">Three stops before your first session. Nothing is decided until you have spoken to us.</p></div>
+  <ol class="stops">
+    <li><h3>A free call with us</h3><p>Your background, what you want next and which programme fits.</p></li>
+    <li><h3>Tell us your story</h3><p>A short form about your experience, skills and goals.</p></li>
+    <li><h3>Confirm your place</h3><p>We send your start date and how to pay.</p></li>
+  </ol>
+  <div class="weekly">
+    <div><b>60 min</b><h3>Group session, every week</h3><p>Live with up to 5 other people at your stage. We work through the week's topic and you practise it out loud.</p></div>
+    <div><b>20 min</b><h3>One-to-one, every week</h3><p>Your coach, your situation: your CV, an interview coming up, or a problem at work.</p></div>
+  </div>
+</div></section>
+
+<!-- Coaches section parked: add back when photos and bios are ready -->
+
+<section id="faq" class="sec"><div class="wrap faq">
+  <h2>Good to know</h2>
+  <div>
+    <details open><summary>Is it online?</summary><p>Yes. Group sessions and one-to-ones run on Google Meet.</p></details>
+    <details><summary>How do I pay?</summary><p>By bank transfer, every 4 weeks in advance. We send a reminder a week before each payment.</p></details>
+    <details><summary>How big are the groups?</summary><p>Up to 6 people, so every client gets personal attention.</p></details>
+    <details><summary>Do you guarantee a job?</summary><p>No one honestly can. We help you build the skills, examples and story that UK tech employers look for.</p></details>
+  </div>
+</div></section>
+
+<section id="contact" class="sec cta"><div class="wrap">
+  <h2>Every route starts with a call.</h2>
+  <div><p>Email <a href="mailto:hello@sculptorcoaching.com">hello@sculptorcoaching.com</a> or call or WhatsApp <a href="tel:+447846556477" style="white-space:nowrap">+44 7846 556477</a>.</p><a class="btn cta-call" href="mailto:hello@sculptorcoaching.com">Book a free call</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><img src="../assets/brand/sculptor-coaching-logo.svg" alt="Sculptor Coaching" style="height:28px;width:auto"><span>© Sculptor Coaching · Website by Bammdigital</span></div></footer>
+<script>
+(function(){if(window.matchMedia&&matchMedia('(hover: none) and (pointer: coarse)').matches){document.querySelectorAll('a.cta-call').forEach(function(a){a.href='tel:+447846556477'})}})();
+</script>
+</body>
+</html>
