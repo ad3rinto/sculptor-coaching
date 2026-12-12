@@ -31,6 +31,23 @@ body{margin:0;background:#f7f3ec}
 img{max-width:100%}
 a{color:#1e4d3a}a:hover{color:#163a2c}
 [hidden]{display:none !important}
+#interest-open:hover{background:#1e4d3a;color:#f7f3ec !important}
+.if-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px 24px}
+.if-field{display:flex;flex-direction:column;gap:8px;font-size:15px;font-weight:600;margin:0;padding:0;border:0;min-width:0}
+.if-field em{font-style:normal;font-weight:400;color:#5e6b63}
+.if-field legend{padding:0;margin-bottom:8px}
+.if-field input[type=text],.if-field input[type=email],.if-field input[type=tel]{font:inherit;font-weight:400;font-size:16px;color:#1f2a24;background:#fffdf8;border:1px solid #c9bfae;border-radius:4px;padding:12px 14px;width:100%}
+.if-field input:focus{outline:2px solid #1e4d3a;outline-offset:1px;border-color:#1e4d3a}
+.if-field input[aria-invalid=true]{border-color:#b4532a}
+.if-choice{flex-direction:row;flex-wrap:wrap;gap:8px 20px;font-weight:400}
+.if-choice legend{font-weight:600;width:100%}
+.if-choice label,.if-check{display:flex;align-items:flex-start;gap:10px;cursor:pointer}
+.if-check{margin-top:16px;font-size:15px;line-height:22px}
+.if-choice input,.if-check input{accent-color:#1e4d3a;width:18px;height:18px;margin:2px 0 0;flex:none}
+.if-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+#interest-form button:hover{background:#9a4522 !important}
+#interest-form button:disabled{opacity:.6;cursor:wait}
+@media (max-width:640px){#interest > div{padding:28px 20px !important}}
 a:focus-visible,summary:focus-visible{outline:2px solid #1e4d3a;outline-offset:2px}
 #contact a:focus-visible{outline-color:#f7f3ec}
 [tabindex="0"]:focus-visible{outline:2px solid #1e4d3a;outline-offset:2px}
@@ -244,7 +261,7 @@ summary{cursor:pointer}
 <li>Draft stakeholder updates people actually read</li>
 </ul>
 <p style="margin: 20px 0 0; font-size: 15px; line-height: 24px; color: #5e6b63">Watch at your own pace, with a workbook for every module.</p>
-<p style="margin: 28px 0 0"><a href="mailto:hello@sculptorcoaching.com?subject=Practical%20AI%20for%20BAs%20and%20PMs" style="display: inline-block; text-decoration: none; border: 1.5px solid #1e4d3a; color: #1e4d3a; padding: 14px 28px; border-radius: 4px; font-weight: 700">Register your interest</a></p>
+<p style="margin: 28px 0 0"><a href="#interest" id="interest-open" aria-controls="interest" aria-expanded="false" style="display: inline-block; text-decoration: none; border: 1.5px solid #1e4d3a; color: #1e4d3a; padding: 14px 28px; border-radius: 4px; font-weight: 700">Register your interest</a></p>
 </div>
 <figure style="margin: 0">
 <!-- Video slot. To go live, set COURSE_TRAILER_ID in the script at the bottom of this page. Nothing else needs to change. -->
@@ -257,6 +274,34 @@ summary{cursor:pointer}
 </div>
 <figcaption id="course-video-caption" style="margin-top: 12px; font-size: 14px; color: #5e6b63">Practical AI for BAs and PMs, course trailer</figcaption>
 </figure>
+</div>
+<div id="interest" hidden style="max-width: 1120px; margin: 0 auto; padding: 0 32px 96px">
+<div style="max-width: 760px; background: #f7f3ec; border: 1px solid #ddd5c7; border-radius: 8px; padding: 40px">
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; color: #5e6b63">REGISTER YOUR INTEREST</p>
+<h3 style="margin: 10px 0 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 1.15">Hear first when the course opens</h3>
+<p style="margin: 12px 0 0; color: #5e6b63; font-size: 15px; line-height: 24px">Leave your details and we'll be in touch. No spam, and you can ask us to remove your details at any time.</p>
+<form id="interest-form" novalidate style="margin-top: 28px">
+<div class="if-grid">
+<label class="if-field"><span>Full name</span><input name="name" type="text" autocomplete="name" required></label>
+<label class="if-field"><span>Email</span><input name="email" type="email" autocomplete="email" required></label>
+<label class="if-field"><span>Phone <em>(optional)</em></span><input name="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. 07700 900123"></label>
+<fieldset class="if-field if-choice"><legend>Best way to reach you</legend>
+<label><input type="radio" name="contact_pref" value="Email" checked> Email</label>
+<label><input type="radio" name="contact_pref" value="Phone call"> Phone call</label>
+<label><input type="radio" name="contact_pref" value="WhatsApp"> WhatsApp</label>
+</fieldset>
+</div>
+<label class="if-check"><input type="checkbox" name="coaching" value="Yes"> I'd also like to hear about the coaching programmes</label>
+<label class="if-check"><input type="checkbox" name="consent" value="Yes" required> I agree to Sculptor Coaching contacting me about the course using the details above.</label>
+<div class="if-hp" aria-hidden="true"><label>Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label></div>
+<p id="interest-error" role="alert" style="margin: 16px 0 0; color: #b4532a; font-weight: 600; font-size: 15px"></p>
+<p style="margin: 20px 0 0"><button type="submit" style="font: inherit; cursor: pointer; border: 0; background: #b4532a; color: #ffffff; padding: 16px 32px; border-radius: 4px; font-weight: 700">Register my interest</button></p>
+</form>
+<div id="interest-done" hidden role="status">
+<p style="margin: 28px 0 0; font-family: 'DM Serif Display', Georgia, serif; font-size: 26px; line-height: 1.2; color: #1e4d3a">Thank you. You're on the list.</p>
+<p style="margin: 10px 0 0; color: #5e6b63; font-size: 15px; line-height: 24px">We'll be in touch when the course opens. In the meantime, you can email <a href="mailto:hello@sculptorcoaching.com">hello@sculptorcoaching.com</a> with any questions.</p>
+</div>
+</div>
 </div>
 </section>
 
@@ -334,6 +379,45 @@ var COURSE_TRAILER_ID = '';
   f.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0';
   document.getElementById('course-video-holding').remove();
   box.appendChild(f);
+})();
+
+// Google Apps Script web app URL that saves "Register your interest" entries to the
+// "Website – course interest sign-ups" Google Sheet. Left empty, the form opens an email instead.
+var INTEREST_FORM_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxXWXpPptVSl3VzuPAjRM9QJ8qgWnp2Ih16yEDYTDEaMQPixWufi47rV-8OLIE2bmnwQA/exec';
+
+(function(){
+  var panel=document.getElementById('interest'),open=document.getElementById('interest-open');
+  var form=document.getElementById('interest-form'),err=document.getElementById('interest-error');
+  function show(){panel.hidden=false;open.setAttribute('aria-expanded','true');
+    panel.scrollIntoView({behavior:'smooth',block:'start'});
+    setTimeout(function(){form.elements.name.focus({preventScroll:true});},400);}
+  open.addEventListener('click',function(e){e.preventDefault();show();});
+  if(location.hash==='#interest')show();
+  form.addEventListener('submit',function(e){
+    e.preventDefault();err.textContent='';
+    var f=form.elements,pref=form.querySelector('input[name=contact_pref]:checked').value,bad=null;
+    [f.name,f.email,f.phone].forEach(function(i){i.removeAttribute('aria-invalid');});
+    function fail(el,msg){if(!bad){bad=el;err.textContent=msg;}el.setAttribute('aria-invalid','true');}
+    if(!f.name.value.trim())fail(f.name,'Please add your name.');
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email.value.trim()))fail(f.email,'Please add a valid email address.');
+    if(pref!=='Email'&&f.phone.value.replace(/[^0-9]/g,'').length<10)fail(f.phone,'Please add a phone number so we can '+(pref==='WhatsApp'?'message':'call')+' you.');
+    if(!bad&&!f.consent.checked){bad=f.consent;err.textContent='Please tick the box so we can contact you.';}
+    if(bad){bad.focus();return;}
+    if(f.website.value)return;
+    var data={name:f.name.value.trim(),email:f.email.value.trim(),phone:f.phone.value.trim(),contact_pref:pref,
+      coaching:f.coaching.checked?'Yes':'No',consent:'Yes',page:location.href};
+    function done(){form.hidden=true;document.getElementById('interest-done').hidden=false;}
+    if(!INTEREST_FORM_ENDPOINT){
+      var body='Name: '+data.name+'\nEmail: '+data.email+'\nPhone: '+(data.phone||'-')+'\nBest way to reach me: '+data.contact_pref+'\nAlso interested in coaching: '+data.coaching;
+      location.href='mailto:hello@sculptorcoaching.com?subject='+encodeURIComponent('Course interest: '+data.name)+'&body='+encodeURIComponent(body);
+      return;
+    }
+    var btn=form.querySelector('button');btn.disabled=true;btn.textContent='Sending…';
+    fetch(INTEREST_FORM_ENDPOINT,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)})
+      .then(done)
+      .catch(function(){btn.disabled=false;btn.textContent='Register my interest';
+        err.textContent='Sorry, that did not send. Please try again, or email hello@sculptorcoaching.com.';});
+  });
 })();
 
 // On phones, "Book a free call" dials straight through. Desktop keeps the email and scroll behaviour.
