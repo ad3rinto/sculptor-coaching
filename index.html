@@ -275,10 +275,11 @@ summary{cursor:pointer}
 <h2 style="margin: 28px 0 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 50px; line-height: 1.08">Start with a conversation</h2>
 <p style="margin: 16px auto 0; max-width: 520px; font-size: 18px; line-height: 28px">Email <a href="mailto:hello@sculptorcoaching.com" style="color: #f7f3ec">hello@sculptorcoaching.com</a> or call or WhatsApp <a href="tel:+447846556477" style="color: #f7f3ec; white-space: nowrap">+44 7846 556477</a> and we'll set up a call.</p>
 <a href="mailto:hello@sculptorcoaching.com" class="cta-call" style="display: inline-block; margin-top: 32px; text-decoration: none; background: #f7f3ec; color: #1e4d3a; padding: 16px 32px; border-radius: 4px; font-weight: 700">Book a free call</a>
-<p class="social-row" hidden style="margin: 32px 0 0; display: flex; justify-content: center; align-items: center; gap: 20px; font-size: 15px">
-<span style="opacity: 0.85">Follow us</span>
+<p class="social-row" hidden style="margin: 32px 0 0; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 20px; font-size: 15px">
+<span style="opacity: 0.85; white-space: nowrap">Follow us</span>
 <a data-social="instagram" hidden href="#" aria-label="Sculptor Coaching on Instagram" style="color: #f7f3ec; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>Instagram</a>
 <a data-social="youtube" hidden href="#" aria-label="Sculptor Coaching on YouTube" style="color: #f7f3ec; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 600"><svg aria-hidden="true" width="22" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg>YouTube</a>
+<a data-social="x" hidden href="#" aria-label="Sculptor Coaching on X (Twitter)" style="color: #f7f3ec; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 600"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg>X</a>
 </p>
 </div>
 </section>
@@ -290,6 +291,7 @@ summary{cursor:pointer}
 <span class="social-row" hidden style="display: inline-flex; align-items: center; gap: 16px">
 <a data-social="instagram" hidden href="#" aria-label="Sculptor Coaching on Instagram" style="color: #1e4d3a; display: inline-flex"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a>
 <a data-social="youtube" hidden href="#" aria-label="Sculptor Coaching on YouTube" style="color: #1e4d3a; display: inline-flex"><svg aria-hidden="true" width="22" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg></a>
+<a data-social="x" hidden href="#" aria-label="Sculptor Coaching on X (Twitter)" style="color: #1e4d3a; display: inline-flex"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.8 3h3.1l-6.8 7.7L22 21h-6.2l-4.9-6.4L5.3 21H2.2l7.3-8.3L2 3h6.4l4.4 5.8L17.8 3zm-1.1 16.2h1.7L7.4 4.7H5.6l11.1 14.5z"/></svg></a>
 </span>
 <span>© Sculptor Coaching · Website by Bammdigital</span>
 </div>
@@ -299,8 +301,9 @@ summary{cursor:pointer}
 // ---- Site settings: the only lines to edit when these go live ----
 // Full profile links, e.g. 'https://www.instagram.com/yourhandle/'. Left empty, the icons stay hidden.
 var SOCIAL_LINKS = {
-  instagram: '', // PLACEHOLDER: waiting for the Instagram link
-  youtube: ''    // PLACEHOLDER: waiting for the YouTube channel link
+  instagram: 'https://www.instagram.com/sculptorcoaching/',
+  youtube: 'https://www.youtube.com/@SculptorCoach',
+  x: 'https://x.com/Sculptorcoach'
 };
 // The YouTube video ID of the course trailer (the part after "v=" or after "youtu.be/").
 // Left empty, the homepage shows the "coming soon" holding panel.
