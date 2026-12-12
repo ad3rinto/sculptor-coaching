@@ -30,6 +30,7 @@ body{margin:0;background:#f7f3ec}
 *,*::before,*::after{box-sizing:border-box}
 img{max-width:100%}
 a{color:#1e4d3a}a:hover{color:#163a2c}
+[hidden]{display:none !important}
 a:focus-visible,summary:focus-visible{outline:2px solid #1e4d3a;outline-offset:2px}
 #contact a:focus-visible{outline-color:#f7f3ec}
 [tabindex="0"]:focus-visible{outline:2px solid #1e4d3a;outline-offset:2px}
@@ -52,6 +53,7 @@ summary{cursor:pointer}
 <nav aria-label="Main" style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-weight: 600; font-size: 15px">
 <a href="#path" style="text-decoration: none; color: #1f2a24">How it works</a>
 <a href="#compare" style="text-decoration: none; color: #1f2a24">Compare programmes</a>
+<a href="#course" style="text-decoration: none; color: #1f2a24">AI course</a>
 <a href="#faq" style="text-decoration: none; color: #1f2a24">Questions</a>
 <a href="#contact" style="text-decoration: none; border: 1.5px solid #1e4d3a; color: #1e4d3a; padding: 8px 18px; border-radius: 4px; font-weight: 700">Contact us</a>
 </nav>
@@ -229,7 +231,36 @@ summary{cursor:pointer}
 </div>
 </section>
 
-<section id="faq" style="max-width: 880px; margin: 0 auto; padding: 0 32px 96px">
+<section id="course" style="background: #fffdf8; border-top: 1px solid #ddd5c7; border-bottom: 1px solid #ddd5c7">
+<div style="max-width: 1120px; margin: 0 auto; padding: 96px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 48px; align-items: center">
+<div>
+<p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; color: #5e6b63">SELF-PACED COURSE</p>
+<h2 style="margin: 12px 0 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 46px; line-height: 1.1">Practical AI for BAs and PMs</h2>
+<p style="margin: 20px 0 0; font-size: 17px; line-height: 28px">Six short modules on using AI for the everyday work of business analysis and project management. You follow one realistic project from start to finish, and learn to check what AI gives you before anyone else sees it.</p>
+<ul style="margin: 20px 0 0; padding: 0 0 0 20px; color: #5e6b63; font-size: 15px; line-height: 26px">
+<li>Turn a meeting transcript into clear requirements</li>
+<li>Write and test user stories</li>
+<li>Keep a RAID log and status report honest</li>
+<li>Draft stakeholder updates people actually read</li>
+</ul>
+<p style="margin: 20px 0 0; font-size: 15px; line-height: 24px; color: #5e6b63">Watch at your own pace, with a workbook for every module.</p>
+<p style="margin: 28px 0 0"><a href="mailto:hello@sculptorcoaching.com?subject=Practical%20AI%20for%20BAs%20and%20PMs" style="display: inline-block; text-decoration: none; border: 1.5px solid #1e4d3a; color: #1e4d3a; padding: 14px 28px; border-radius: 4px; font-weight: 700">Register your interest</a></p>
+</div>
+<figure style="margin: 0">
+<!-- Video slot. To go live, set COURSE_TRAILER_ID in the script at the bottom of this page. Nothing else needs to change. -->
+<div id="course-video" style="position: relative; width: 100%; aspect-ratio: 16 / 9; border-radius: 8px; overflow: hidden; background: #1e4d3a; color: #f7f3ec">
+<div id="course-video-holding" style="position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 16px; text-align: center; padding: 24px">
+<svg aria-hidden="true" width="72" height="72" viewBox="0 0 72 72" fill="none"><circle cx="36" cy="36" r="34" stroke="#f7f3ec" stroke-width="2"/><path d="M29 24v24l20-12z" fill="#b4532a"/></svg>
+<span style="font-family: 'DM Serif Display', Georgia, serif; font-size: 28px; line-height: 1.2">Course trailer coming soon</span>
+<span style="font-size: 14px; line-height: 22px; opacity: 0.8">A short look inside the first module.</span>
+</div>
+</div>
+<figcaption id="course-video-caption" style="margin-top: 12px; font-size: 14px; color: #5e6b63">Practical AI for BAs and PMs, course trailer</figcaption>
+</figure>
+</div>
+</section>
+
+<section id="faq" style="max-width: 880px; margin: 0 auto; padding: 96px 32px">
 <p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.12em; color: #5e6b63">QUESTIONS</p>
 <h2 style="margin: 12px 0 32px; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 46px; line-height: 1.1">Good to know</h2>
 <details open style="border-top: 1px solid #ddd5c7; padding: 20px 0"><summary style="font-weight: 700; font-size: 18px">Is it online?</summary><p style="margin: 10px 0 0; color: #5e6b63">Yes. Group sessions and one-to-ones run on Google Meet.</p></details>
@@ -244,16 +275,64 @@ summary{cursor:pointer}
 <h2 style="margin: 28px 0 0; font-family: 'DM Serif Display', Georgia, serif; font-weight: 400; font-size: 50px; line-height: 1.08">Start with a conversation</h2>
 <p style="margin: 16px auto 0; max-width: 520px; font-size: 18px; line-height: 28px">Email <a href="mailto:hello@sculptorcoaching.com" style="color: #f7f3ec">hello@sculptorcoaching.com</a> or call or WhatsApp <a href="tel:+447846556477" style="color: #f7f3ec; white-space: nowrap">+44 7846 556477</a> and we'll set up a call.</p>
 <a href="mailto:hello@sculptorcoaching.com" class="cta-call" style="display: inline-block; margin-top: 32px; text-decoration: none; background: #f7f3ec; color: #1e4d3a; padding: 16px 32px; border-radius: 4px; font-weight: 700">Book a free call</a>
+<p class="social-row" hidden style="margin: 32px 0 0; display: flex; justify-content: center; align-items: center; gap: 20px; font-size: 15px">
+<span style="opacity: 0.85">Follow us</span>
+<a data-social="instagram" hidden href="#" aria-label="Sculptor Coaching on Instagram" style="color: #f7f3ec; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 600"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg>Instagram</a>
+<a data-social="youtube" hidden href="#" aria-label="Sculptor Coaching on YouTube" style="color: #f7f3ec; display: inline-flex; align-items: center; gap: 8px; text-decoration: none; font-weight: 600"><svg aria-hidden="true" width="22" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg>YouTube</a>
+</p>
 </div>
 </section>
 
 </main>
 <footer style="max-width: 1120px; margin: 0 auto; padding: 28px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 14px; color: #5e6b63">
 <img src="assets/brand/sculptor-coaching-logo.svg" alt="Sculptor Coaching" style="height: 30px; width: auto">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px">
+<span class="social-row" hidden style="display: inline-flex; align-items: center; gap: 16px">
+<a data-social="instagram" hidden href="#" aria-label="Sculptor Coaching on Instagram" style="color: #1e4d3a; display: inline-flex"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor"/></svg></a>
+<a data-social="youtube" hidden href="#" aria-label="Sculptor Coaching on YouTube" style="color: #1e4d3a; display: inline-flex"><svg aria-hidden="true" width="22" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9.2v5.6l4.8-2.8z" fill="currentColor"/></svg></a>
+</span>
 <span>© Sculptor Coaching · Website by Bammdigital</span>
+</div>
 </footer>
 </div>
 <script>
+// ---- Site settings: the only lines to edit when these go live ----
+// Full profile links, e.g. 'https://www.instagram.com/yourhandle/'. Left empty, the icons stay hidden.
+var SOCIAL_LINKS = {
+  instagram: '', // PLACEHOLDER: waiting for the Instagram link
+  youtube: ''    // PLACEHOLDER: waiting for the YouTube channel link
+};
+// The YouTube video ID of the course trailer (the part after "v=" or after "youtu.be/").
+// Left empty, the homepage shows the "coming soon" holding panel.
+var COURSE_TRAILER_ID = '';
+
+(function(){
+  var any=false;
+  document.querySelectorAll('a[data-social]').forEach(function(a){
+    var url=SOCIAL_LINKS[a.getAttribute('data-social')];
+    if(!url)return;
+    a.href=url;a.target='_blank';a.rel='noopener';a.hidden=false;any=true;
+  });
+  if(any)document.querySelectorAll('.social-row').forEach(function(r){r.hidden=false;});
+})();
+
+(function(){
+  var id=(COURSE_TRAILER_ID||'').trim();
+  if(!/^[A-Za-z0-9_-]{6,20}$/.test(id))return;
+  var box=document.getElementById('course-video');
+  var f=document.createElement('iframe');
+  // youtube-nocookie.com is YouTube's privacy-enhanced mode: no tracking cookies until the visitor presses play.
+  f.src='https://www.youtube-nocookie.com/embed/'+id+'?rel=0&modestbranding=1';
+  f.title='Practical AI for BAs and PMs, course trailer';
+  f.loading='lazy';
+  f.allow='accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share';
+  f.referrerPolicy='strict-origin-when-cross-origin';
+  f.allowFullscreen=true;
+  f.style.cssText='position:absolute;inset:0;width:100%;height:100%;border:0';
+  document.getElementById('course-video-holding').remove();
+  box.appendChild(f);
+})();
+
 // On phones, "Book a free call" dials straight through. Desktop keeps the email and scroll behaviour.
 (function(){
   if(!window.matchMedia||!matchMedia('(hover: none) and (pointer: coarse)').matches)return;
